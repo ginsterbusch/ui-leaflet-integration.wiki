@@ -1,18 +1,18 @@
-=== Available tile service handles ===
+### Available tile service handles
 
 * default - uses the OSM mapnik tile server 
 * osm_bw - OSM mapnik in black and white
 * mapquest
 
 
-=== Q. Where do I place the marker text? ===
-A. Right inside the shortcode, eg. `[ui_leaflet_map]your <strong>nifty</strong> HTML text :)[/ui_leaflet_map]
+### Q. Where do I place the marker text?
+A. Right inside the shortcode, eg. `[ui_leaflet_map]your <strong>nifty</strong> HTML text :)[/ui_leaflet_map]`
 
-=== Q. What is with this latitude and longitude thingy? ===
+### Q. What is with this latitude and longitude thingy?
 
 A. If you came this far and really still have to ask, then you are wrong here. Please [read it all up in wikipedia](https://en.wikipedia.org/wiki/Geographic_coordinate_system) and then come back! :P
 
-=== Q. How to get the correct geographic / position data? ===
+### Q. How to get the correct geographic / position data?
 
 A. A few years ago, it was quite easy to just extract it from the Google Maps HTML code ("integrate it on your homepage" or so).
 Sadly, that has changed. But wait, there are better methods nowadays :)
@@ -24,7 +24,7 @@ The currently easiest method is:
 * In the "details" view, search for "Centre Point" - this contains the latitude and longitude (format: "latitude, longitude")
 * Done :)
 
-==== Example ====
+#### Example
 * Open OSM Nominatim
 * Search for "Fischbrunnen, München" (it's a famous fountain in Munich, right on the Marienplatz :))
 * [Click on "details"](http://nominatim.openstreetmap.org/details.php?place_id=86088942)
@@ -33,9 +33,9 @@ The currently easiest method is:
 * Thus the shortcode would be: `[ui_leaflet_map latitude="48.1372317" longitude="11.5761799974694"]`
 
 
-=== Q. Default position ===
+### Q. Default position
 A. If no position is set, the map latitude and longitude defaults to "48.1372568, 11.5759285", which is located on the Marienplatz in Munich.
 Actually, it's nearly identical to the position shown in the example :D
 
-=== Q. I have a question ===
+### Q. I have a question
 A. Chances are, someone else has asked it. Either check out the support forum at WP or take a look at the official issue tracker: http://github.com/ginsterbusch/ui-leaflet-integration/issues
