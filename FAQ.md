@@ -17,7 +17,18 @@ A. If you came this far and really still have to ask, then you are wrong here. P
 A. A few years ago, it was quite easy to just extract it from the Google Maps HTML code ("integrate it on your homepage" or so).
 Sadly, that has changed. But wait, there are better methods nowadays :)
 
-The currently easiest method is:
+There are two known methods. Easiest one first:
+
+### LatLong.net
+
+* Go to http://www.latlong.net/convert-address-to-lat-long.html
+* Enter the address you need coordinates for into the "Address" field
+* Done ;)
+
+Note: Looks like they are using some kind of OpenStreetMap-based service underneath, because the results for the regular test case - "Fischbrunnen, München" - are identical to OSM searches / Nominatim-based services.
+
+
+### OSM Nominatim Service
 
 * Look up the address in the [OSM Nominatim service](http://nominatim.openstreetmap.org)
 * When the result is displayed, click on "details" of the correct "result box" (or open it in a new tab)
