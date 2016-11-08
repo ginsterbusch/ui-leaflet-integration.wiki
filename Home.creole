@@ -12,3 +12,4 @@ This is a proper integration of the Leaflet map library. Aimed at experienced us
 
 === Quick links ===
 * [[Shortcode documentation]]
+* [[How to look up geopositional data|FAQ#q-how-to-get-the-correct-geographic--position-data]]
