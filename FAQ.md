@@ -48,5 +48,36 @@ Note: Looks like they are using some kind of OpenStreetMap-based service underne
 A. If no position is set, the map latitude and longitude defaults to "48.1372568, 11.5759285", which is located on the Marienplatz in Munich.
 Actually, it's nearly identical to the position shown in the example :D
 
+## Q. Loading a different Leaflet.js version
+
+There are several (programmatical) options available. First would be to load just a different local version:
+
+* Use the `ui_leaflet_load_leaflet_version` filter hook to switch between the different versions supplied in the `assets` directory - just add the version as a **string**, eg. '0.7.7' for the old stable release.
+* Available versions: 0.7.7, 1.0.1, 1.2, 1.3
+
+Second choice: Loading external libraries, as suggested by the Leaflet.js download page.
+
+* Use the filter hook `ui_leaflet_js_url' for the JavaScript file ..
+* .. and the filter hook `ui_leaflet_css_url` for the CSS file 
+
+#### Example
+
+```<?php
+function my_custom_leaflet_js() {
+return 'https://unpkg.com/leaflet@1.3.1/dist/leaflet.js';
+}
+
+add_filter( 'ui_leaflet_js_url', 'my_custom_leaflet_js' );
+
+function my_custom_leaflet_css() {
+return 'https://unpkg.com/leaflet@1.3.1/dist/leaflet.css';
+}
+
+add_filter( 'ui_leaflet_css_url', 'my_custom_leaflet_css' );
+?>``` 
+
+
+
+
 ## Q. I have a question
 A. Chances are, someone else has asked it. Either check out the support forum at WP or take a look at the official issue tracker: http://github.com/ginsterbusch/ui-leaflet-integration/issues
