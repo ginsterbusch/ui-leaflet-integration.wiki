@@ -62,7 +62,8 @@ Second choice: Loading external libraries, as suggested by the Leaflet.js downlo
 
 #### Example
 
-```<?php
+```php
+<?php
 function my_custom_leaflet_js() {
 return 'https://unpkg.com/leaflet@1.3.1/dist/leaflet.js';
 }
@@ -74,7 +75,8 @@ return 'https://unpkg.com/leaflet@1.3.1/dist/leaflet.css';
 }
 
 add_filter( 'ui_leaflet_css_url', 'my_custom_leaflet_css' );
-?>``` 
+?>
+``` 
 
 
 
