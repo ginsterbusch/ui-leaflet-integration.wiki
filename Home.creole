@@ -9,6 +9,7 @@ This is a proper integration of the Leaflet map library. Aimed at experienced us
 * Optionally position the marker somewhere else on that map
 * A few helpful filter hooks
 * On-demand loading of the respective JS files
+* Optionally display a simple search field overlay using Leaflet Control Geocoder by Per Liedman (https://github.com/perliedman/leaflet-control-geocoder)
 
 === Quick links ===
 * [[Shortcode documentation]]
